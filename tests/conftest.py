@@ -7,9 +7,6 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from api.client import SpaceXClient
 
-KNOWN_LAUNCH_ID   = "5eb87cd9ffd86e000604b32a"
-INVALID_ID        = "000000000000000000000000"
-NONEXISTENT_ID    = "not-a-valid-id"
 
 @pytest.fixture(scope="session")
 def client():
