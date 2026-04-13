@@ -1,5 +1,3 @@
-"""Pydantic-схемы для валидации ответов SpaceX API v4."""
-
 from __future__ import annotations
 from typing import Any, Optional
 from pydantic import BaseModel, field_validator
@@ -49,7 +47,6 @@ class Rocket(BaseModel):
 
 
 class LaunchSchema(BaseModel):
-    """Схема одного запуска SpaceX."""
     id: str
     name: str
     date_utc: str
@@ -85,7 +82,6 @@ class LaunchSchema(BaseModel):
 
 
 class LaunchListItem(BaseModel):
-    """Облегчённая схема для элемента в списке запусков."""
     id: str
     name: str
     date_utc: str
@@ -95,7 +91,6 @@ class LaunchListItem(BaseModel):
 
 
 class RocketSchema(BaseModel):
-    """Схема ракеты."""
     id: str
     name: str
     type: str
@@ -121,7 +116,6 @@ class RocketSchema(BaseModel):
 
 
 class LaunchpadSchema(BaseModel):
-    """Схема стартовой площадки."""
     id: str
     name: str
     full_name: str
@@ -142,6 +136,5 @@ class LaunchpadSchema(BaseModel):
 
 
 class ErrorResponse(BaseModel):
-    """Общая схема ошибки."""
     error: Optional[str] = None
     message: Optional[str] = None
