@@ -1,15 +1,8 @@
-"""
-Тесты для эндпоинтов стартовых площадок SpaceX API v4.
-
-Покрытие:
-- GET /launchpads
-- GET /launchpads/{id}
-"""
 
 import pytest
 from api.schemas import LaunchpadSchema
 from utils.helpers import assert_fields_present
-from tests.conftest import KNOWN_LAUNCHPAD_ID, NONEXISTENT_ID, INVALID_ID
+from conftest import KNOWN_LAUNCH_ID, INVALID_ID, NONEXISTENT_ID
 
 
 LAUNCHPAD_REQUIRED_FIELDS = [

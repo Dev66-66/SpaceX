@@ -2,7 +2,7 @@
 import pytest
 from api.schemas import LaunchSchema
 from utils.helpers import assert_fields_present, is_valid_iso8601, is_valid_url
-from tests.conftest import KNOWN_LAUNCH_ID, INVALID_ID, NONEXISTENT_ID
+from conftest import KNOWN_LAUNCH_ID, INVALID_ID, NONEXISTENT_ID
 
 
 LAUNCH_REQUIRED_FIELDS = [

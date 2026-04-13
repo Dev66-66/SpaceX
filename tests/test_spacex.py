@@ -1,18 +1,3 @@
-"""
-Автоматизированные тесты SpaceX API v4.
-Вариант 19 — Лабораторная работа №4.
-
-Покрытие (32 теста):
-  - Позитивные    : 9
-  - Негативные    : 6
-  - Граничные     : 4
-  - Состояния     : 5
-  - Параметризов. : 4 (1 метод × 4 набора данных)
-  - Интеграцион.  : 4
-
-Фикстуры (client, latest_launch, all_launches, all_rockets,
-all_launchpads) определены в conftest.py и доступны автоматически.
-"""
 
 import pytest
 from api.schemas import LaunchSchema, RocketSchema, LaunchpadSchema

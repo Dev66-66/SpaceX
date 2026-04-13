@@ -1,15 +1,9 @@
-"""
-Тесты для эндпоинтов ракет SpaceX API v4.
 
-Покрытие:
-- GET /rockets
-- GET /rockets/{id}
-"""
 
 import pytest
 from api.schemas import RocketSchema
 from utils.helpers import assert_fields_present
-from tests.conftest import KNOWN_ROCKET_ID, NONEXISTENT_ID, INVALID_ID
+from conftest import KNOWN_LAUNCH_ID, INVALID_ID, NONEXISTENT_ID
 
 
 ROCKET_REQUIRED_FIELDS = [
